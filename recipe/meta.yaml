@@ -3,7 +3,7 @@
 
 package:
   name: r-ggflowchart
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fb630ed91852310684d15a92d5ba88bb00779ef4230ac88e512561226df32359
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
